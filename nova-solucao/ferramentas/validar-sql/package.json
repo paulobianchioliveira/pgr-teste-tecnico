@@ -1,0 +1,9 @@
+{
+  "name": "crdigital-validar-sql",
+  "private": true,
+  "description": "Executa o SQL da API no PGlite (PostgreSQL em WASM, em memória) para validar sem Docker.",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}

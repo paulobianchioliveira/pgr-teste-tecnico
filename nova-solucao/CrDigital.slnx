@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CrDigital.Api/CrDigital.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CrDigital.Tests/CrDigital.Tests.csproj" />
+  </Folder>
+</Solution>
